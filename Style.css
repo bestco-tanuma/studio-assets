@@ -136,7 +136,7 @@ body {
   position: relative;
   width: 100%;
   height: 700px;
-  background-image: url("__MAIN_BG_URL__");
+  background-image: url("main-bg.jpg");
   background-size: auto 100%;
   background-position: center top;
   background-repeat: no-repeat;
@@ -899,7 +899,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("__CTA_BANNER_BG_URL__");
+  background-image: url("cta-banner-bg.jpg");
   background-size: cover;
   background-position: center;
   border-radius: 8px;
